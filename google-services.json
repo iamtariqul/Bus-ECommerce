@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "162895117490",
+    "project_id": "cardoctordiu",
+    "storage_bucket": "cardoctordiu.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:162895117490:android:5373bb9c43458f8473ddab",
+        "android_client_info": {
+          "package_name": "com.example.task_manger"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "162895117490-d46efp3jr1iogi1r17020cqjip4ophl2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.task_manger",
+            "certificate_hash": "670d7b9e652b4e0776991c0940f4e8e9a94ed999"
+          }
+        },
+        {
+          "client_id": "162895117490-n38m6m3tihldcnnag7k4h3cnrp1sruu1.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDHj0ktNTdbbsD50c4tdmlwcq5I6r2tW9g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "162895117490-n38m6m3tihldcnnag7k4h3cnrp1sruu1.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
